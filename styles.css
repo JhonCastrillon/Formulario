@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #d3d3d3; 
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    height: 100vh;           
+}
+
+
+.formulario {
+    background-image: url(img/formulario.avif); 
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+    border-radius: 10px;
+    width: 500px;
+    color: rgb(14, 2, 2);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+
+
+
+
+.formulario h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+select, 
+input[type="text"], 
+input[type="number"], 
+input[type="email"], 
+input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 5px;
+}
+
+.checklist {
+    margin-top: 5px;
+}
+
+.botones {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button[type="reset"] {
+    background-color: #ff6b6b;
+    color: white;
+}
+
+button[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.9;
+}
